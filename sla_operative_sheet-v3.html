@@ -688,7 +688,7 @@ function allocateBonusPoints() {
     msg += `5: CHA = ${allocated.cha} (max ${maxValues.cha})\n`;
     msg += `6: COOL = ${allocated.cool} (max ${maxValues.cool})\n`;
     msg += `7: LUCK/FLUX = ${allocated.luck} (max ${maxValues.luck})\n\n`;
-    msg += "Enter a command: type the corresponding number to add one point, or type the number followed by '-' to subtract (e.g., '1' or '1-'). Type 'done' to finish:";
+    msg += "Type the number next to the corresponding STAT to add 1 point to that STAT, or type the corresponding STAT number followed by '-' to deduct 1 point.  Use up all remaining STAT Points. Type 'done' to finish:";
     
     let input = prompt(msg, "");
     if (!input) break;
